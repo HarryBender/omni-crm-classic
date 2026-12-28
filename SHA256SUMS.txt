@@ -1,0 +1,2 @@
+381139761df26366a2ce163e6fec2a7c00c4686899e625fe3e94ed6e90cc0272  omni-classic-team-chrome-1.1.zip
+5519f426d61e2e43ae3715324fb048f1bbd2629b8a9a67ba821e913c8ebcd965  omni-classic-team-firefox-1.1.zip

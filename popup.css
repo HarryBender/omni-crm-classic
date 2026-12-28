@@ -1,0 +1,64 @@
+body {
+  width: 326px;
+  margin: 0;
+  padding: 16px;
+  background: #202529;
+  color: #f5f7fa;
+  font: 14px system-ui;
+  color-scheme: dark;
+}
+form {
+  display: grid;
+  gap: 10px;
+  margin-top: 12px;
+}
+p,
+output {
+  margin: 4px 0;
+  color: #bdcbd5;
+  font-size: 12px;
+  line-height: 1.45;
+}
+hr {
+  border: 0;
+  border-top: 1px solid #495057;
+  margin: 14px 0;
+}
+input,
+select,
+button {
+  padding: 8px;
+  border: 1px solid #495057;
+  border-radius: 5px;
+  background: #2c333b;
+  color: white;
+  min-width: 0;
+}
+button {
+  cursor: pointer;
+}
+button:first-child {
+  background: #1260ac;
+}
+button:hover {
+  filter: brightness(1.25);
+}
+output {
+  color: #ffdc74;
+}
+input[type='checkbox'] {
+  accent-color: #478fe4;
+}
+
+textarea {
+  box-sizing: border-box;
+  width: 100%;
+  background: #2c333b;
+  color: white;
+  padding: 6px;
+  border-radius: 5px;
+  resize: vertical;
+}
+summary {
+  cursor: pointer;
+}

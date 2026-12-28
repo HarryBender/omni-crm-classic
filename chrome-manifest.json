@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Omni CRM — классический вид",
+  "version": "1.1",
+  "description": "Отчёты ОКК, обращения и заявки в карточках клиентов.",
+  "permissions": ["storage", "alarms"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://crm.asy.dev/*"],
+      "css": ["classic.css"],
+      "js": ["icons.js", "classic.js", "notify.js", "winter.js", "filters.js", "font.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "host_permissions": ["https://crm.asy.dev/*", "https://api.telegram.org/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["Tiny5.ttf"],
+      "matches": ["https://crm.asy.dev/*"]
+    }
+  ],
+  "minimum_chrome_version": "120",
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "96": "icon96.png",
+    "128": "icon128.png"
+  }
+}
