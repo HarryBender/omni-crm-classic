@@ -2,7 +2,7 @@
 
 Расширение для сотрудников, которые работают с отчётами ОКК и карточками клиентов на crm.asy.dev. Нужна действующая учётная запись CRM.
 
-**[Скачать для Chrome](https://github.com/HarryBender/omni-crm-classic/raw/refs/heads/main/omni-classic-team-chrome-1.1.zip)** · **[Скачать для Firefox](https://github.com/HarryBender/omni-crm-classic/raw/refs/heads/main/omni-classic-team-firefox-1.1.zip)**
+**[Скачать для Chrome](https://raw.githubusercontent.com/HarryBender/omni-crm-classic/513a1457e3e7f9c14103690a65542cbd131abf8e/omni-classic-team-chrome-1.1.zip)** · **[Скачать для Firefox](https://raw.githubusercontent.com/HarryBender/omni-crm-classic/513a1457e3e7f9c14103690a65542cbd131abf8e/omni-classic-team-firefox-1.1.zip)**
 
 ## Установка версии 1.1
 
