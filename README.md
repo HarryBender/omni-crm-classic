@@ -1,8 +1,8 @@
-# Классический вид для Omni CRM
+# Legacy View for Omni CRM
 
 Расширение для сотрудников ОКК, которые работают на [crm.asy.dev](https://crm.asy.dev/orders/quality-reports). Нужна учётная запись CRM. Проект независимый. Доступ к заявкам и доступные действия определяет CRM.
 
-**[Скачать для Firefox](https://github.com/HarryBender/omni-crm-classic/raw/main/omni-classic-firefox-1.6.zip)** · **[Скачать для Chrome](https://github.com/HarryBender/omni-crm-classic/raw/main/omni-classic-chrome-1.6.zip)**
+**[Скачать для Firefox](https://github.com/HarryBender/omni-crm-classic/raw/main/omni-classic-firefox-1.6.1.zip)** · **[Скачать для Chrome](https://github.com/HarryBender/omni-crm-classic/raw/main/omni-classic-chrome-1.6.1.zip)**
 
 [Изменения](CHANGELOG.md) · [Обработка данных](PRIVACY.md) · [Проверка сборки](VERIFY.md) · [Шрифт и права](NOTICE.md)
 
