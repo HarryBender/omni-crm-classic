@@ -1,2 +1,2 @@
-381139761df26366a2ce163e6fec2a7c00c4686899e625fe3e94ed6e90cc0272  omni-classic-team-chrome-1.1.zip
-5519f426d61e2e43ae3715324fb048f1bbd2629b8a9a67ba821e913c8ebcd965  omni-classic-team-firefox-1.1.zip
+dd6aadb6386be76179f05a2aea1f50051cb8686c8c0188318b5c3e8f87b607ee  omni-classic-chrome-1.6.zip
+7a447f6ac1f599a88ce289a3d9bd1d0dad15e6837db4201cd647542577d4cc70  omni-classic-firefox-1.6.zip

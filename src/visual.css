@@ -1,0 +1,138 @@
+#cc-wallpaper {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  pointer-events: none !important;
+  border: none !important;
+  z-index: -1 !important;
+}
+html[data-cc-wall][data-cc-wall] :is(body, #app, #app > div, main, #root, #root > div):not([role='dialog']) {
+  background: transparent !important;
+}
+html[data-cc-wall] body {
+  isolation: isolate;
+}
+html[data-cc-wall][data-cc-wall] :is(.table-scroll, table, tbody, tr):has([data-cc-report-action]) {
+  background: transparent !important;
+}
+html:is([data-cc-wall], [data-glass])[data-crm-classic-reports-page]
+  table[data-crm-classic-reports]
+  tbody
+  tr:nth-child(n):not(:hover)
+  > td:not([data-cc-ad='bright']) {
+  background-color: rgba(22, 28, 35, var(--cc-odd, 0.76)) !important;
+}
+html:is([data-cc-wall], [data-glass])[data-crm-classic-reports-page]
+  table[data-crm-classic-reports]
+  tbody
+  tr:nth-child(even):not(:hover)
+  > td:not([data-cc-ad='bright']) {
+  background-color: rgba(12, 18, 24, var(--cc-even, 0.82)) !important;
+}
+@property --cc-glow {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #53f5ff;
+}
+@keyframes cc-spectrum {
+  0%,
+  100% {
+    --cc-glow: #53f5ff;
+  }
+  33% {
+    --cc-glow: #ff5adb;
+  }
+  66% {
+    --cc-glow: #adff65;
+  }
+}
+html[data-rgbbuttons] {
+  animation: cc-spectrum 5s linear infinite !important;
+}
+html[data-rgbbuttons]
+  body:is(body, #app)
+  :is(button, .btn, [role='button'], [data-cc-report-action]):not(:disabled) {
+  box-shadow:
+    inset 0 0 0 1.5px var(--cc-glow, #53f5ff),
+    0 0 8px color-mix(in srgb, var(--cc-glow, #53f5ff) 50%, transparent) !important;
+}
+html[data-rgbframe] #app nav:first-of-type > div:first-child {
+  position: relative;
+}
+html[data-rgbframe] #app nav:first-of-type > div:first-child::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  inset: auto 6px 0;
+  height: 2px;
+  z-index: 1;
+  background: repeating-linear-gradient(
+      to right,
+      #f00 0%,
+      #f0f 8.333333%,
+      #00f 16.666667%,
+      #0ff 25%,
+      #0f0 33.333333%,
+      #ff0 41.666667%,
+      #f00 50%
+    )
+    0 0 / 200% 100%;
+  animation: cc-flow 6s linear infinite;
+}
+@keyframes cc-flow {
+  to {
+    background-position: -100% 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html[data-rgbbuttons],
+  html[data-rgbframe] #app nav:first-of-type > div:first-child::after {
+    animation: none !important;
+  }
+}
+
+html[data-cc-custom] {
+  --cc-odd: 0.62;
+  --cc-even: 0.7;
+}
+html[data-cc-wall] section:has(table[data-crm-classic-reports]),
+html[data-cc-wall]
+  section:has(table[data-crm-classic-reports])
+  :is(div, section):has(table[data-crm-classic-reports]),
+html[data-cc-wall] table[data-crm-classic-table],
+html[data-cc-wall] table[data-crm-classic-table] :is(tbody, tr) {
+  background: transparent !important;
+}
+html[data-glass] {
+  --cc-odd: 0.45;
+  --cc-even: 0.55;
+  --cc-surface: linear-gradient(122deg, #edfbff24, #b8dafa08 32%, #93a6f211 80%, #ffffff17), #111b2b60;
+  --cc-rim:
+    inset 0 1px 0 #ffffff55, inset 0 0 0 1px #ddedff32, inset 0 -1px 2px #c5dcff18, 0 6px 22px #04081424;
+}
+html[data-glass] #app nav > div:first-child,
+html[data-glass][data-crm-classic] main div:has(> div > #qr-start-qf),
+html[data-glass][data-crm-classic] body section:has(table[data-crm-classic-reports]),
+html[data-glass][data-crm-classic]
+  body
+  .table-scroll:has(> table[data-crm-classic-table]:not([data-crm-classic-reports])) {
+  background: var(--cc-surface) !important;
+  backdrop-filter: blur(13px) saturate(155%);
+  border-radius: 14px !important;
+  box-shadow: var(--cc-rim) !important;
+}
+html[data-glass] body table[data-crm-classic-table] thead th {
+  background: linear-gradient(#ffffff16, #ffffff04), #1c283bed !important;
+  border-color: #b7d4ff38 !important;
+}
+html[data-glass] body table[data-crm-classic-reports] tbody td {
+  border-color: #d6e8ff29 !important;
+}
+html[data-glass] body :is(.btn, button, [data-cc-report-action]):not(:disabled) {
+  background-image: linear-gradient(165deg, #fff3, transparent 58%, #ffffff0d) !important;
+  border-radius: 8px !important;
+}
+html[data-glass] body table[data-crm-classic-reports] tbody tr:hover > td:not([data-cc-ad='bright']) {
+  background-color: #36465be8 !important;
+}

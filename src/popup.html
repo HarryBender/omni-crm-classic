@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+  <meta charset="utf-8" />
+  <title>Omni CRM</title>
+  <link rel="stylesheet" href="popup.css" />
+  <label>
+    <input id="enabled" type="checkbox" disabled />
+    Классический вид
+  </label>
+  <p id="status" role="status">Отчёты ОКК и клиенты</p>
+  <hr />
+  <strong>Оформление CRM</strong>
+  <label style="display: block; margin: 8px 0">
+    <input type="checkbox" id="snow" />
+    Снег
+  </label>
+  <label>
+    <input type="checkbox" id="fest" />
+    Хэппи ню э
+  </label>
+  <div id="visuals"></div>
+  <hr />
+  <strong>Подсветка и уведомления</strong>
+  <form id="settings" autocomplete="off">
+    <details>
+      <summary>Жёлтая подсветка рекламы</summary>
+      <p>
+        По одному имени на строку. Список хранится в этом браузере. Для очистки удалите все строки и
+        сохраните.
+      </p>
+      <textarea id="ads" rows="5" aria-label="Имена для подсветки"></textarea>
+    </details>
+    <label>
+      <input type="checkbox" id="active" />
+      Уведомления в Telegram
+    </label>
+    <input id="token" type="password" placeholder="Токен бота" aria-label="Токен бота" autocomplete="off" />
+    <label for="tags">Кому разрешён доступ</label>
+    <textarea id="tags" rows="2" placeholder="@user1, @user2"></textarea>
+    <span id="count"></span>
+    <select id="mode" aria-label="Какие заявки отправлять">
+      <option value="all">Все новые заявки</option>
+      <option value="take">Только с кнопкой «Взять»</option>
+    </select>
+    <select id="interval" aria-label="Обновление отчёта">
+      <option value="0">Без автообновления</option>
+      <option value="30">Применять фильтры каждые 30 с</option>
+      <option value="60">Применять фильтры каждую минуту</option>
+      <option value="120">Применять фильтры каждые 2 мин</option>
+    </select>
+    <p>
+      При включении рассылки Telegram получает токен бота, а подписчики из списка — номер заявки, источник,
+      город, рекламу, ФИО мастера и время. Подписка в личном чате — /start, отписка — /stop.
+    </p>
+    <p>
+      Оставьте отчёт открытым. Интервал задаёт, как часто нажимать «Применить». Первая загрузка без рассылки.
+    </p>
+    <div>
+      <button>Сохранить</button>
+      <button type="button" id="test">Тест</button>
+      <button type="button" id="clear">Удалить токен</button>
+    </div>
+    <output id="result"></output>
+  </form>
+  <script src="icons.js"></script>
+  <script src="popup.js"></script>
+  <script src="visual.js"></script>
+</html>
