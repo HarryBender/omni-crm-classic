@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+  <meta charset="utf-8" />
+  <meta name="referrer" content="no-referrer" />
+  <title>Свой фон · Omni CRM</title>
+  <link rel="stylesheet" href="wall.css" />
+  <body class="design">
+    <main>
+      <small>OMNI CRM　 /　 ОФОРМЛЕНИЕ</small>
+      <h1>Свой фон</h1>
+      <div id="preview"></div>
+      <p>Фото или видео до 64 МБ. Файл останется в этом браузере. Видео повторяется без звука.</p>
+      <label>
+        Выбрать файл
+        <input id="file" type="file" accept="image/*,video/*" />
+      </label>
+      <p>
+        Или вставьте прямую HTTPS-ссылку на фото или видео. При открытии CRM браузер будет обращаться к этому
+        сайту.
+      </p>
+      <div>
+        <input id="url" type="url" placeholder="https://…" aria-label="Ссылка" />
+        <button id="check">Показать</button>
+      </div>
+      <p id="info" role="status"></p>
+      <div>
+        <button id="save" disabled>Установить фон</button>
+        <button id="clear">Удалить фон</button>
+      </div>
+    </main>
+    <script src="wall.js"></script>
+  </body>
+</html>

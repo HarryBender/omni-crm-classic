@@ -2,7 +2,7 @@
 
 1. Скачайте исходники той же версии и откройте папку проекта в терминале.
 2. Выполните `python build.py` с Python 3.10 или новее. Достаточно стандартной библиотеки. Скрипт создаёт два ZIP, распакованные папки в `build` и новый файл контрольных сумм.
-3. Сравните результат с [опубликованными SHA-256](https://github.com/HarryBender/omni-crm-classic/blob/v1.6.1/SHA256SUMS.txt). В PowerShell используйте `Get-FileHash *.zip -Algorithm SHA256`, в macOS — `shasum -a 256 *.zip`.
+3. Сравните результат с [опубликованными SHA-256](https://github.com/HarryBender/omni-crm-classic/blob/main/SHA256SUMS.txt). В PowerShell используйте `Get-FileHash *.zip -Algorithm SHA256`, в macOS — `shasum -a 256 *.zip`.
 
 В [src](src) находятся общие скрипты, стили, шрифт и значки. В [firefox](firefox) и [chrome](chrome) лежат файлы для соответствующего браузера. Сборка копирует файлы без минификации и сетевых запросов.
 

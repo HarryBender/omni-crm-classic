@@ -8,6 +8,7 @@ sums = []
 for browser in ("chrome", "firefox"):
     files = sorted(p for folder in ("src", browser) for p in (root / folder).iterdir()
                    if p.suffix in {".js", ".css", ".json", ".ttf", ".html", ".png", ".txt"})
+    files.sort(key=lambda p: (p.name not in {"background.js", "manifest.json", "font.css"}, p.name.lower()))
     manifest = json.loads((root / browser / "manifest.json").read_text("utf-8"))
     name = f"omni-classic-{browser}-{manifest['version']}.zip"
     target = root / "build" / browser

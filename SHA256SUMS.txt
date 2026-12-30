@@ -1,2 +1,2 @@
 b475a6f23b3ff9770aabc6131f5dbc04852f5f3de4dce46b09b94fcc255d981f  omni-classic-chrome-1.6.1.zip
-f0506ba910a616010a32049ad3d41ffd60f4d4c4259cfd8d535a83d3a422dd6b  omni-classic-firefox-1.6.1.zip
+7a447f6ac1f599a88ce289a3d9bd1d0dad15e6837db4201cd647542577d4cc70  omni-classic-firefox-1.6.zip
